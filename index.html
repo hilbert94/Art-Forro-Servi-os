@@ -1,0 +1,281 @@
+<!DOCTYPE html>
+<html lang="pt-br">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Art Forro Serviços | Fortaleza CE</title>
+
+<style>
+*{
+    margin:0;
+    padding:0;
+    box-sizing:border-box;
+    font-family: Arial, Helvetica, sans-serif;
+}
+
+body{
+    background:#f4f6f8;
+    color:#222;
+}
+
+/* HEADER */
+header{
+    background:#0f172a;
+    color:white;
+    padding:20px 50px;
+    display:flex;
+    justify-content:space-between;
+    align-items:center;
+    flex-wrap:wrap;
+}
+
+header h1{
+    font-size:22px;
+    color:#38bdf8;
+}
+
+nav a{
+    color:white;
+    text-decoration:none;
+    margin-left:20px;
+    font-weight:bold;
+}
+
+nav a:hover{
+    color:#38bdf8;
+}
+
+/* HERO */
+.hero{
+    background:linear-gradient(rgba(0,0,0,0.6),rgba(0,0,0,0.6)),
+    url('https://images.unsplash.com/photo-1503387762-592deb58ef4e') center/cover;
+    color:white;
+    text-align:center;
+    padding:120px 20px;
+}
+
+.hero h2{
+    font-size:40px;
+    margin-bottom:15px;
+}
+
+.hero p{
+    font-size:18px;
+    margin-bottom:25px;
+}
+
+.btn{
+    background:#22c55e;
+    color:white;
+    padding:15px 25px;
+    border:none;
+    border-radius:8px;
+    text-decoration:none;
+    font-weight:bold;
+    display:inline-block;
+    transition:0.3s;
+}
+
+.btn:hover{
+    background:#16a34a;
+}
+
+/* SECTIONS */
+section{
+    padding:60px 20px;
+    max-width:1100px;
+    margin:auto;
+}
+
+h3{
+    text-align:center;
+    margin-bottom:40px;
+    font-size:28px;
+    color:#0f172a;
+}
+
+/* SERVICES */
+.services{
+    display:grid;
+    grid-template-columns:repeat(auto-fit,minmax(250px,1fr));
+    gap:20px;
+}
+
+.card{
+    background:white;
+    border-radius:10px;
+    box-shadow:0 5px 15px rgba(0,0,0,0.1);
+    overflow:hidden;
+    transition:0.3s;
+}
+
+.card:hover{
+    transform:translateY(-5px);
+    box-shadow:0 10px 20px rgba(0,0,0,0.15);
+}
+
+.card img{
+    width:100%;
+    height:180px;
+    object-fit:cover;
+}
+
+.card-content{
+    padding:15px;
+}
+
+.card h4{
+    color:#0ea5e9;
+    margin-bottom:10px;
+}
+
+/* ABOUT */
+.about{
+    background:#0f172a;
+    color:white;
+    text-align:center;
+    padding:60px 20px;
+    border-radius:10px;
+}
+
+/* TESTIMONIALS */
+.testimonials{
+    display:grid;
+    grid-template-columns:repeat(auto-fit,minmax(250px,1fr));
+    gap:20px;
+}
+
+.testimonials div{
+    background:white;
+    padding:20px;
+    border-radius:10px;
+}
+
+/* CONTACT */
+.contact{
+    text-align:center;
+}
+
+/* WHATSAPP */
+.whatsapp{
+    position:fixed;
+    bottom:20px;
+    right:20px;
+    background:#25D366;
+    color:white;
+    padding:15px 18px;
+    border-radius:50px;
+    font-weight:bold;
+    text-decoration:none;
+}
+
+footer{
+    text-align:center;
+    padding:20px;
+    background:#0f172a;
+    color:white;
+}
+</style>
+</head>
+
+<body>
+
+<header>
+    <h1>Art Forro Serviços</h1>
+    <nav>
+        <a href="#servicos">Serviços</a>
+        <a href="#sobre">Sobre</a>
+        <a href="#contato">Contato</a>
+    </nav>
+</header>
+
+<div class="hero">
+    <h2>Forro, Gesso e Comunicação Visual</h2>
+    <p>Fortaleza e Região Metropolitana • Orçamento sem compromisso • Atendimento rápido</p>
+    <a class="btn" href="https://wa.me/5585987205829" target="_blank">Solicitar Orçamento</a>
+</div>
+
+<section id="servicos">
+    <h3>Nossos Serviços</h3>
+
+    <div class="services">
+
+        <div class="card">
+            <img src="imagens/forro1.jpg" alt="Forro PVC">
+            <div class="card-content">
+                <h4>Forro PVC</h4>
+                <p>Instalação rápida, limpa e durável.</p>
+            </div>
+        </div>
+
+        <div class="card">
+            <img src="imagens/gesso1.jpeg" alt="Gesso">
+            <div class="card-content">
+                <h4>Gesso</h4>
+                <p>Rebaixamento, sancas e acabamento profissional.</p>
+            </div>
+        </div>
+
+        <div class="card">
+            <img src="imagens/acm1.jpg" alt="Fachadas ACM">
+            <div class="card-content">
+                <h4>Fachadas ACM</h4>
+                <p>Modernidade para seu negócio.</p>
+            </div>
+        </div>
+
+        <div class="card">
+            <img src="imagens/aluminio1.jpg" alt="Alumínio">
+            <div class="card-content">
+                <h4>Alumínio</h4>
+                <p>Estruturas resistentes e seguras.</p>
+            </div>
+        </div>
+
+        <div class="card">
+            <img src="imagens/letras.jpeg" alt="Letras Caixa">
+            <div class="card-content">
+                <h4>Letras Caixa</h4>
+                <p>Comunicação visual moderna e elegante.</p>
+            </div>
+        </div>
+
+        <div class="card">
+            <img src="imagens/reformass.jpeg" alt="Reformas">
+            <div class="card-content">
+                <h4>Reformas</h4>
+                <p>Transformamos seu ambiente com qualidade.</p>
+            </div>
+        </div>
+
+    </div>
+</section>
+
+<section id="sobre" class="about">
+    <h3>Sobre Nós</h3>
+    <p>
+        A Art Forro Serviços atua em Fortaleza e região metropolitana oferecendo qualidade,
+        rapidez e confiança em cada projeto executado.
+    </p>
+</section>
+
+<section id="contato" class="contact">
+    <h3>Contato</h3>
+    <p>Atendimento em Fortaleza e região metropolitana</p>
+    <p>Orçamento sem compromisso</p>
+
+    <a class="btn" href="https://wa.me/5585987205829" target="_blank">
+        Falar no WhatsApp
+    </a>
+</section>
+
+<a class="whatsapp" href="https://wa.me/5585987205829" target="_blank">
+    WhatsApp
+</a>
+
+<footer>
+    <p>© 2026 Art Forro Serviços</p>
+</footer>
+
+</body>
+</html>
